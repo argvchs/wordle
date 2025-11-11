@@ -1,0 +1,9 @@
+[submodule "many-small-files"]
+	path = many-small-files
+	url = https://github.com/salto-io/many-small-files.git
+[submodule "Xanado"]
+	path = Xanado
+	url = https://github.com/cdot/Xanado.git
+[submodule "xwy"]
+	path = xwy
+	url = https://github.com/dict2024/xwy.git

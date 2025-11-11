@@ -1,0 +1,7 @@
+.cache/
+compile_commands.json
+config.txt
+data.txt
+generator
+interactor
+solver
